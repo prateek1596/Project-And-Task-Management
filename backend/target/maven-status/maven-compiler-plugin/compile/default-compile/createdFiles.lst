@@ -1,0 +1,14 @@
+com\example\projecttool\repository\ProjectRepository.class
+com\example\projecttool\security\JwtUtil.class
+com\example\projecttool\controller\TaskController.class
+com\example\projecttool\ProjectToolApplication.class
+com\example\projecttool\controller\AuthController.class
+com\example\projecttool\model\User.class
+com\example\projecttool\model\Task.class
+com\example\projecttool\controller\ProjectController.class
+com\example\projecttool\repository\TaskRepository.class
+com\example\projecttool\model\Project.class
+com\example\projecttool\service\ProjectService.class
+com\example\projecttool\config\SecurityConfig.class
+com\example\projecttool\repository\UserRepository.class
+com\example\projecttool\service\TaskService.class

@@ -1,0 +1,15 @@
+C:\Users\prate\OneDrive\Desktop\project-task-tool\backend\src\main\java\com\example\projecttool\controller\AuthController.java
+C:\Users\prate\OneDrive\Desktop\project-task-tool\backend\src\main\java\com\example\projecttool\repository\UserRepository.java
+C:\Users\prate\OneDrive\Desktop\project-task-tool\backend\src\main\java\com\example\projecttool\service\TaskService.java
+C:\Users\prate\OneDrive\Desktop\project-task-tool\backend\src\main\java\com\example\projecttool\controller\TaskController.java
+C:\Users\prate\OneDrive\Desktop\project-task-tool\backend\src\main\java\com\example\projecttool\ProjectToolApplication.java
+C:\Users\prate\OneDrive\Desktop\project-task-tool\backend\src\main\java\com\example\projecttool\service\UserService.java
+C:\Users\prate\OneDrive\Desktop\project-task-tool\backend\src\main\java\com\example\projecttool\model\User.java
+C:\Users\prate\OneDrive\Desktop\project-task-tool\backend\src\main\java\com\example\projecttool\config\SecurityConfig.java
+C:\Users\prate\OneDrive\Desktop\project-task-tool\backend\src\main\java\com\example\projecttool\model\Project.java
+C:\Users\prate\OneDrive\Desktop\project-task-tool\backend\src\main\java\com\example\projecttool\service\ProjectService.java
+C:\Users\prate\OneDrive\Desktop\project-task-tool\backend\src\main\java\com\example\projecttool\repository\ProjectRepository.java
+C:\Users\prate\OneDrive\Desktop\project-task-tool\backend\src\main\java\com\example\projecttool\controller\ProjectController.java
+C:\Users\prate\OneDrive\Desktop\project-task-tool\backend\src\main\java\com\example\projecttool\model\Task.java
+C:\Users\prate\OneDrive\Desktop\project-task-tool\backend\src\main\java\com\example\projecttool\security\JwtUtil.java
+C:\Users\prate\OneDrive\Desktop\project-task-tool\backend\src\main\java\com\example\projecttool\repository\TaskRepository.java
