@@ -1,0 +1,42 @@
+body {
+  margin: 0;
+  background: radial-gradient(circle at 20% 20%, #0f172a, #1e293b, #0f2027);
+  color: white;
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.1);
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+  border-color: rgba(0, 255, 174, 0.7);
+  box-shadow: 0 0 40px rgba(0, 255, 174, 0.3);
+  transform: translateY(-4px);
+}
+
+.neon-text {
+  background: linear-gradient(90deg, #00f5ff, #00ff8f, #8b5cf6);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.gradient-btn {
+  background: linear-gradient(90deg, #00f5ff, #00ff8f);
+  color: black !important;
+  font-weight: bold;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.gradient-btn:hover {
+  background: linear-gradient(90deg, #00ff8f, #00f5ff);
+  box-shadow: 0 0 20px #00ffae;
+}

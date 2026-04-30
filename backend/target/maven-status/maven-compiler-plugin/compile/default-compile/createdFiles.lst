@@ -1,5 +1,4 @@
 com\example\projecttool\repository\ProjectRepository.class
-com\example\projecttool\security\JwtUtil.class
 com\example\projecttool\controller\TaskController.class
 com\example\projecttool\ProjectToolApplication.class
 com\example\projecttool\controller\AuthController.class

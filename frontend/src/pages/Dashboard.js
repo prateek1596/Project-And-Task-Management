@@ -9,16 +9,17 @@ import {
   Button,
 } from "@mui/material";
 import { motion, AnimatePresence } from "framer-motion";
+import { useNavigate } from "react-router-dom";
 import ProjectList from "../components/ProjectList";
 import TaskList from "../components/TaskList";
 
 export default function Dashboard() {
   const [tab, setTab] = useState(0);
+  const navigate = useNavigate();
 
   const handleLogout = () => {
-    // Clear local storage (token, user data, etc.)
     localStorage.clear();
-    window.location.href = "/login";
+    navigate("/login");
   };
 
   return (
@@ -30,6 +31,27 @@ export default function Dashboard() {
         position: "relative",
       }}
     >
+      {/* 🔹 Calendar Button (Top Left) */}
+      <Button
+        onClick={() => navigate("/calendar")}
+        variant="contained"
+        sx={{
+          position: "absolute",
+          top: 20,
+          left: 20,
+          background: "linear-gradient(90deg, #00e5ff, #007bff)",
+          color: "black",
+          borderRadius: "25px",
+          fontWeight: "bold",
+          px: 3,
+          "&:hover": {
+            background: "linear-gradient(90deg, #007bff, #00e5ff)",
+          },
+        }}
+      >
+        📅 Calendar
+      </Button>
+
       {/* 🔹 Logout Button (Top Right) */}
       <Button
         onClick={handleLogout}
@@ -51,6 +73,7 @@ export default function Dashboard() {
         Logout
       </Button>
 
+      {/* 🔹 Title */}
       <Typography
         variant="h4"
         fontWeight="bold"
@@ -65,6 +88,7 @@ export default function Dashboard() {
         Project & Task Dashboard
       </Typography>
 
+      {/* 🔹 Card Container */}
       <Paper
         elevation={10}
         sx={{
@@ -74,7 +98,7 @@ export default function Dashboard() {
           p: 2,
         }}
       >
-        {/* 🔹 Tabs with Curved Style */}
+        {/* Tabs */}
         <Box
           sx={{
             borderRadius: "25px",
@@ -131,6 +155,7 @@ export default function Dashboard() {
           </Tabs>
         </Box>
 
+        {/* Animated Tab Content */}
         <AnimatePresence mode="wait">
           {tab === 0 && (
             <motion.div

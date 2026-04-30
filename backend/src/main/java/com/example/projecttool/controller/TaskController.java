@@ -4,6 +4,7 @@ import com.example.projecttool.model.Task;
 import com.example.projecttool.service.TaskService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+
 import java.util.List;
 
 @RestController
@@ -22,10 +23,17 @@ public class TaskController {
         return service.list(projectId);
     }
 
-    // --- Create a new task for a project ---
+    // --- Create a new task ---
     @PostMapping
     public Task create(@RequestBody Task task, @RequestParam(required = false) Long projectId) {
         return service.create(task, projectId);
+    }
+
+    // --- Update task ---
+    @PutMapping("/{id}")
+    public ResponseEntity<Task> update(@PathVariable Long id, @RequestBody Task updatedTask) {
+        Task task = service.update(id, updatedTask);
+        return ResponseEntity.ok(task);
     }
 
     // --- Delete a task ---

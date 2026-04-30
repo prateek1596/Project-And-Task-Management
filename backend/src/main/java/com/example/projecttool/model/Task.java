@@ -2,6 +2,7 @@ package com.example.projecttool.model;
 
 import javax.persistence.*;
 import com.fasterxml.jackson.annotation.JsonBackReference;
+import java.time.LocalDate;
 
 @Entity
 @Table(name = "tasks")
@@ -17,7 +18,8 @@ public class Task {
 
     private String status;
     private String assignee;
-    private String dueDate;
+
+    private LocalDate dueDate; // ✅ changed from String → LocalDate
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "project_id")
@@ -42,8 +44,8 @@ public class Task {
     public String getAssignee() { return assignee; }
     public void setAssignee(String assignee) { this.assignee = assignee; }
 
-    public String getDueDate() { return dueDate; }
-    public void setDueDate(String dueDate) { this.dueDate = dueDate; }
+    public LocalDate getDueDate() { return dueDate; }
+    public void setDueDate(LocalDate dueDate) { this.dueDate = dueDate; }
 
     public Project getProject() { return project; }
     public void setProject(Project project) { this.project = project; }

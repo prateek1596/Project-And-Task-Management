@@ -15,4 +15,5 @@ public class ProjectService {
     public List<Project> list() { return repo.findAll(); }
     public Project create(Project p) { return repo.save(p); }
     public void delete(Long id) { repo.deleteById(id); }
+    
 }
